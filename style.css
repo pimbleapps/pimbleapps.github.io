@@ -100,3 +100,5 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
  .stage .ph{width:27%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.order{width:100%;border-radius:28px;margin-top:8px;box-shadow:0 2px 0 var(--line),0 30px 60px -40px rgba(0,0,0,.35)}
